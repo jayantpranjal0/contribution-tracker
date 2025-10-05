@@ -6,6 +6,7 @@ import {
   notifyPRChange,
   notifyFirstTimeContributor,
   isFirstTimeContributor,
+  commentOnPRWithContributionLevel,
 } from "lib/notifications/notify-pr-change"
 import { EXCLUDED_BOTS } from "lib/constants"
 import type { AnalyzedPR } from "lib/types"
@@ -61,6 +62,9 @@ async function main() {
       )
       const prAnalysis = await analyzePRWithAI(pullRequest, repository)
       analyzedPullRequests.push(prAnalysis)
+
+      // Comment on the PR with contribution level information
+      await commentOnPRWithContributionLevel(prAnalysis)
 
       if (contributor && pullRequest.merged_at) {
         console.log(

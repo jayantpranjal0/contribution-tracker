@@ -1,14 +1,19 @@
 # contribution-tracker
 
-[contributions.tscircuit.com](https://contributions.tscircuit.com) ・ [tscircuit.com](https://tscircuit.com) ・ [Contribution Overviews](./contribution-overviews/) ・ [Changelogs](./changelogs/)
+[contributions.tscircuit.com](https://contributions.tscircuit.com) ・ [tscircuit.com](https://tscircuit.com) ・ [Contribution Overviews](./contribution-overviews/) ・ [Changelogs](./changelogs/) ・ [🤖 Bot Setup](./BOT-SETUP.md)
 
-Generates weekly contribution overviews for tscircuit contributors. Check out all
+Generates weekly contribution overviews for tscircuit contributors and provides automated PR scoring via tscircuitbot. Check out all
 the [contribution overviews here](./contribution-overviews/)
 You can find AI-generated monthly changelogs in the [changelogs directory](./changelogs/).
+
+## ✨ Features
 
 - All PRs in the tscircuit org are scanned/summarized via an LLM
 - The LLM classifies each Diff/PR as into a set of attributes for scoring
 - All the PRs, summaries, and classifications are organized into charts and tables for [the website](https://contributions.tscircuit.com)
+- **🤖 Automated Bot Comments**: tscircuitbot automatically comments on PRs with contribution levels and scores
+
+> **New**: [🤖 TSCircuit Bot Setup Guide](./BOT-SETUP.md) - Learn how to deploy the bot to comment on PRs with contribution levels!
 
 > Want to run locally? See the [Development Section](#development)
 
